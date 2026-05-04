@@ -1,0 +1,26 @@
+{
+  "name": "job-portal-service",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "wrangler deploy --dry-run",
+    "preview": "wrangler dev --remote",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.6",
+    "@supabase/supabase-js": "^2.105.3",
+    "arctic": "^3.7.0",
+    "dayjs": "^1.11.20",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.12.16",
+    "nanoid": "^5.1.11",
+    "oslo": "^1.2.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.4.0"
+  }
+}
